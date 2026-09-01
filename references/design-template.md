@@ -1,10 +1,10 @@
 <!--
-design-brief.md 템플릿 — 디자인 AI에게 넘기는 입력. spec과 함께 전달된다.
+documents/design.md 템플릿 — 디자인 AI에게 넘기는 입력. spec과 함께 전달된다.
 규칙: "어떻게 보일지(look & feel)"만. 동작/로직/인터랙션 규칙은 spec의 몫이니 중복하지 말고 cross-ref.
-화면 묶음이 성격이 다르면(앱 vs 랜딩) 이 파일을 surface별로 나눈다: design-brief-app.md / design-brief-landing.md.
+화면 묶음이 성격이 다르면(앱 vs 랜딩) 이 파일을 surface별로 나눈다: design-app.md / design-landing.md.
 -->
 
-# [프로젝트명] Design Brief
+# [프로젝트명] Design
 
 > 함께 읽을 문서: [spec.md](spec.md) — 제품의 무엇/왜/동작은 거기. 이 문서는 비주얼만.
 
